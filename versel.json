@@ -1,0 +1,8 @@
+versel.json
+{
+  "rewrites":
+    "source": "/(.*)",
+    "destination": "server.js"
+    }
+  ]
+}
